@@ -13,6 +13,11 @@ A modern, scalable full-stack URL shortening and real-time analytics platform de
 
 ---
 
+## Demo Video
+[![Link-Lytics Full-Stack URL Shortening Platform](https://repoclip.io/api/badge/a0b14028-d0db-4784-93aa-672e1252849f)](https://repoclip.io/v/a0b14028-d0db-4784-93aa-672e1252849f)
+
+---
+
 ## 🛠️ Tech Stack
 
 ### Backend
